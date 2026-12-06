@@ -47,14 +47,12 @@ Domain dibagi menjadi dua lapisan dengan batas antarmuka di $x_{\text{epi}} = 0{
 ├── .gitignore
 ├── README.md
 ├── requirements.txt
-├── [NAMA_FILE_SCRIPT_ATAU_NOTEBOOK]
+├── simulasi_konduksi_1d.ipynb
 ├── gambar1_evolusi_suhu.png
 ├── gambar2_validasi_konvergensi.png
 ├── gambar3_sensitivitas_perfusi.png
 └── animasi_bioheat_kulit.gif
 ```
-
-*(Sesuaikan lokasi file gambar dan `.gif` jika Anda menyimpannya di dalam subfolder tertentu, serta ganti `[NAMA_FILE_SCRIPT_ATAU_NOTEBOOK]` dengan nama file kode Anda.)*
 
 ## Hasil Visualisasi
 
